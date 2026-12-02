@@ -305,12 +305,22 @@ function SpaceLensMock({ lang }: { lang: Lang }) {
     <div className="space-y-3">
       <div className="flex items-center justify-between">
         <div>
-          <h3 className="text-base font-bold text-white">Space Lens</h3>
+          <div className="flex items-center gap-2">
+            <h3 className="text-base font-bold text-white">Space Lens</h3>
+            <span className="rounded-full bg-white/8 px-2 py-0.5 text-[10px] text-zinc-400">
+              Cache: 09:31
+            </span>
+          </div>
           <p className="font-mono text-[11px] text-zinc-400">/Users/truong</p>
         </div>
-        <span className="text-xs text-zinc-400">
-          {lang === 'vi' ? 'Bản đồ 100% thư mục' : '100% Folder Map'}
-        </span>
+        <div className="text-right">
+          <span className="inline-block rounded-md bg-blue-600 px-2.5 py-1 text-[11px] font-semibold text-white">
+            {lang === 'vi' ? 'Quét lại' : 'Rescan'}
+          </span>
+          <div className="mt-0.5 text-[10px] text-amber-400">
+            {lang === 'vi' ? 'Có 2 nhánh vừa thay đổi' : '2 changed branches'}
+          </div>
+        </div>
       </div>
 
       <div className="space-y-2.5 rounded-xl border border-white/8 bg-[#12151E] p-3.5">

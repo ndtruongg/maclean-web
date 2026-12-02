@@ -43,8 +43,8 @@ export const translations = {
           desc: 'Cộng cả file .app lẫn toàn bộ dữ liệu rải rác trong ~/Library (Application Support, Caches, Containers, Preferences...). Đọc ngày mở gần nhất từ Spotlight để lọc các app bỏ quên lâu ngày.',
         },
         spaceLens: {
-          title: 'Space Lens',
-          desc: 'Bản đồ dung lượng 100% cây thư mục trên máy (kể cả thư mục ẩn). Double-click đi sâu từng tầng, không bao giờ "mù" ổ đĩa.',
+          title: 'Space Lens siêu tốc + Cache tức thì',
+          desc: 'Đo dung lượng bằng lõi C fts_open siêu nhanh, lưu cache cây thư mục để mở lại trong 0ms, đi sâu không giới hạn tầng và tự nhận biết thư mục vừa thay đổi qua FSEvents.',
         },
         systemJunk: {
           title: 'System Junk',
@@ -52,11 +52,11 @@ export const translations = {
         },
         largeUnused: {
           title: 'Large & Unused Files',
-          desc: 'Lọc file nặng (>50MB – >1GB) lâu chưa đụng tới theo loại file, hỗ trợ xem trước tức thì bằng Quick Look chuẩn macOS.',
+          desc: 'Lọc file nặng (>50MB – >1GB) lâu chưa đụng tới theo loại file, lưu sẵn kết quả quét gần nhất và xem trước tức thì bằng Quick Look chuẩn macOS.',
         },
         apfsSync: {
-          title: 'Chuẩn APFS System Settings',
-          desc: 'Hiển thị dung lượng đã dùng & khả dụng khớp hoàn toàn với macOS System Settings, hiển thị rõ cả dung lượng Purgeable.',
+          title: 'Chuẩn APFS & Mở tức thì mọi tab',
+          desc: 'Dung lượng khớp 100% macOS System Settings (gồm cả Purgeable). Toàn bộ 5 tab đều lưu cache thông minh và tự động cập nhật ngay khi bạn dọn dẹp.',
         },
       },
     },
@@ -168,8 +168,8 @@ export const translations = {
           desc: 'Calculates real footprint (.app bundle + scattered files in Application Support, Caches, Containers, Preferences...). Uses Spotlight last-used metadata to surface forgotten apps.',
         },
         spaceLens: {
-          title: 'Space Lens',
-          desc: 'Visual size map of 100% of folders on disk (including hidden dotfolders). Double-click to drill down and never guess where storage went.',
+          title: 'Turbo Space Lens + Instant Cache',
+          desc: 'Powered by POSIX fts_open for blazing speed, persists your folder tree for 0ms reopen & unlimited-depth drill-down, and tracks modified folders via macOS FSEvents.',
         },
         systemJunk: {
           title: 'System Junk',
@@ -177,11 +177,11 @@ export const translations = {
         },
         largeUnused: {
           title: 'Large & Unused Files',
-          desc: 'Filter heavy personal files (>50MB – >1GB) by age since last opened and file type, with built-in macOS Quick Look preview.',
+          desc: 'Filter heavy personal files (>50MB – >1GB) by age since last opened and file type, cached for instant access with built-in macOS Quick Look preview.',
         },
         apfsSync: {
-          title: 'True APFS Disk Metrics',
-          desc: 'Matches macOS System Settings used & available numbers accurately, with clear visibility into APFS Purgeable space.',
+          title: 'True APFS Metrics & Instant Reopen',
+          desc: 'Matches macOS System Settings used & available numbers accurately (including Purgeable space). Every tab caches your last scan and stays in sync as you clean.',
         },
       },
     },

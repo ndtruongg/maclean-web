@@ -10,18 +10,18 @@ export const translations = {
       github: 'GitHub',
     },
     hero: {
-      badge: 'v1.0.0 • Native SwiftUI • Universal (Apple Silicon & Intel)',
+      badge: 'v1.1.0 • Native SwiftUI • Universal (Apple Silicon & Intel)',
       titleStart: 'Giải phóng hàng chục GB trên MacBook.',
       titleAccent: 'Nhẹ, chuẩn native và miễn phí.',
       subtitle:
         'Dọn sạch cache hệ thống, ứng dụng lâu chưa mở và rác lập trình viên chỉ với một cú chạm — chạy 100% offline trên máy, không tài khoản, không theo dõi người dùng.',
       primaryCta: 'Tải cho macOS (.dmg)',
       secondaryCta: 'Xem mã nguồn trên GitHub',
-      metaLine: 'Miễn phí trọn đời • macOS 14.0+ • 3.8 MB • Universal Binary',
+      metaLine: 'Miễn phí trọn đời • macOS 14.0+ • 3.9 MB • Universal Binary',
       previewHint: 'Chọn tab bên dưới để xem giao diện thật của Maclean',
     },
     metrics: [
-      { value: '3.8 MB', label: 'Bộ cài native SwiftUI siêu gọn' },
+      { value: '3.9 MB', label: 'Bộ cài native SwiftUI siêu gọn' },
       { value: 'Universal', label: 'Chạy mượt trên cả M1–M4 & Intel' },
       { value: '100% Offline', label: 'Không tài khoản, không telemetry' },
       { value: '$0', label: 'Miễn phí trọn đời, không thuê bao' },
@@ -82,7 +82,7 @@ export const translations = {
       compareTitle: 'So sánh nhanh',
       compareRows: [
         { label: 'Chi phí', maclean: 'Miễn phí ($0)', others: '~$39 – $89 / năm' },
-        { label: 'Kích thước bộ cài', maclean: '3.8 MB Native SwiftUI', others: '100 – 250 MB' },
+        { label: 'Kích thước bộ cài', maclean: '3.9 MB Native SwiftUI', others: '100 – 250 MB' },
         { label: 'Dev Cleaner 3 tầng (~/.*, artifacts)', maclean: 'Có sẵn đầy đủ', others: 'Hạn chế / Không có' },
         { label: 'Quyền riêng tư', maclean: '100% Offline, không telemetry', others: 'Cần tài khoản / gửi analytics' },
       ],
@@ -95,7 +95,7 @@ export const translations = {
       steps: [
         {
           num: '01',
-          title: 'Tải file Maclean-1.0.0.dmg',
+          title: 'Tải file Maclean-1.1.0.dmg',
           desc: 'Bản Universal chạy mượt trên cả Mac Apple Silicon (M1–M4) và Intel, yêu cầu macOS 14.0 Sonoma trở lên.',
         },
         {
@@ -115,8 +115,8 @@ export const translations = {
     },
     finalCta: {
       title: 'Sẵn sàng làm nhẹ chiếc MacBook của bạn?',
-      subtitle: 'Tải ngay bản Universal 3.8 MB — miễn phí trọn đời, an toàn và không cần đăng ký.',
-      button: 'Tải Maclean v1.0.0 (.dmg)',
+      subtitle: 'Tải ngay bản Universal 3.9 MB — miễn phí trọn đời, an toàn và không cần đăng ký.',
+      button: 'Tải Maclean v1.1.0 (.dmg)',
     },
     footer: {
       tagline: 'Smart macOS Cleaner • Xây dựng bằng Swift & SwiftUI',
@@ -135,18 +135,18 @@ export const translations = {
       github: 'GitHub',
     },
     hero: {
-      badge: 'v1.0.0 • Native SwiftUI • Universal (Apple Silicon & Intel)',
+      badge: 'v1.1.0 • Native SwiftUI • Universal (Apple Silicon & Intel)',
       titleStart: 'Reclaim tens of GB on your Mac.',
       titleAccent: 'Native, fast, and completely free.',
       subtitle:
         'Clean system caches, unused apps, and hidden developer bloat in one click — 100% offline, no account required, zero telemetry.',
       primaryCta: 'Download for macOS (.dmg)',
       secondaryCta: 'View Source on GitHub',
-      metaLine: 'Free forever • macOS 14.0+ • 3.8 MB • Universal Binary',
+      metaLine: 'Free forever • macOS 14.0+ • 3.9 MB • Universal Binary',
       previewHint: 'Click any tab below to explore real Maclean screens',
     },
     metrics: [
-      { value: '3.8 MB', label: 'Ultra-light native SwiftUI binary' },
+      { value: '3.9 MB', label: 'Ultra-light native SwiftUI binary' },
       { value: 'Universal', label: 'Apple Silicon (M1–M4) & Intel' },
       { value: '100% Offline', label: 'No account, zero telemetry' },
       { value: '$0', label: 'Free forever, no subscriptions' },
@@ -207,7 +207,7 @@ export const translations = {
       compareTitle: 'Quick Comparison',
       compareRows: [
         { label: 'Pricing', maclean: 'Free ($0)', others: '~$39 – $89 / year' },
-        { label: 'Installer Size', maclean: '3.8 MB Native SwiftUI', others: '100 – 250 MB' },
+        { label: 'Installer Size', maclean: '3.9 MB Native SwiftUI', others: '100 – 250 MB' },
         { label: '3-Tier Dev Cleaner (~/.*, artifacts)', maclean: 'Built-in & Universal', others: 'Limited / Missing' },
         { label: 'Privacy', maclean: '100% Offline, zero telemetry', others: 'Account / analytics' },
       ],
@@ -220,7 +220,7 @@ export const translations = {
       steps: [
         {
           num: '01',
-          title: 'Download Maclean-1.0.0.dmg',
+          title: 'Download Maclean-1.1.0.dmg',
           desc: 'Universal Binary for Apple Silicon (M1–M4) and Intel Macs running macOS 14.0 Sonoma or newer.',
         },
         {
@@ -240,8 +240,8 @@ export const translations = {
     },
     finalCta: {
       title: 'Ready to make your Mac feel brand new?',
-      subtitle: 'Download the 3.8 MB Universal installer — free forever, safe, and zero sign-up.',
-      button: 'Download Maclean v1.0.0 (.dmg)',
+      subtitle: 'Download the 3.9 MB Universal installer — free forever, safe, and zero sign-up.',
+      button: 'Download Maclean v1.1.0 (.dmg)',
     },
     footer: {
       tagline: 'Smart macOS Cleaner • Built with Swift & SwiftUI',

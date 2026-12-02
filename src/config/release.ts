@@ -4,15 +4,15 @@
  */
 export const RELEASE_CONFIG = {
   appName: 'Maclean',
-  version: '1.0.0',
-  dmgSize: '3.8 MB',
+  version: '1.1.0',
+  dmgSize: '3.9 MB',
   minMacOS: 'macOS 14.0+',
   archLabel: 'Universal (Apple Silicon & Intel)',
 
   githubRepo: 'ndtruongg/maclean',
 
-  // SHA-256 của file build/Maclean-1.0.0.dmg
-  sha256: '0c9f4b28a9ef48a890ef76335500904fa3084ff0faa17bb575ed6032b8cffca1',
+  // SHA-256 của file build/Maclean-1.1.0.dmg
+  sha256: 'edbeef41014589a60ffa6fda588f51abad012ee2e7a96a74a3e461616b436c53',
 
   get githubUrl() {
     return `https://github.com/${this.githubRepo}`
